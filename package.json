@@ -1,0 +1,12 @@
+{
+  "name": "credito-app-node",
+  "version": "1.0.0",
+  "description": "Formulário de entrevista para linha de crédito com backend Node/Express salvando em JSON.",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
